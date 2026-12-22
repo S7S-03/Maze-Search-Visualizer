@@ -1,0 +1,7 @@
+# Maze Search Visualizer uses only the Python Standard Library.
+# No third-party pip packages are required.
+#
+# System Requirements:
+# - Python 3.8 or higher
+# - Tkinter (included with standard Python installers on Windows/macOS;
+#   on Linux/Ubuntu install via: sudo apt-get install python3-tk)
